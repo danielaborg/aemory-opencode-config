@@ -77,7 +77,6 @@
     "session_continue": "alt+c",
     "/fake_command": "ctrl+f",
 
-    "/updated-remotely": "ctrl+alt+r",
     "/doom-loop": "ctrl+alt+l",
     "/arg-test": "ctrl+alt+z",
     "/carry-on": "alt+shift+c",
@@ -95,6 +94,7 @@
     "/integrate-branches--glm-4.7": "ctrl+alt+q",
     "/integrate-branches--kimi": "ctrl+alt+shift+q",
     "/integrate-branches--proxy-opus": "alt+shift+q",
+
     "/merge-dev-into-branch-resolve-conflicts-and-push--kimi": "ctrl+alt+m",
     "/merge-dev-into-branch-resolve-conflicts-and-push--glm-4.7": "ctrl+alt+shift+m",
     "/merge-dev-into-branch-resolve-conflicts-and-push--pickle": "alt+shift+m",
