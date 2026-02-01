@@ -2,11 +2,11 @@
   "doom_loop": "deny",
   "external_directory": "allow",
   "read": "allow",
-  // "write": { "*.md": "allow", "*.txt": "ask", "*": "deny" },
+  "write": "allow",
   "webfetch": "allow",
   "bash": {
     "*": "allow",
     {import:git-permissions.raw},
-    {import:other-bash-permissions.raw},
-  },
+    {import:other-bash-permissions.raw}
+  }
 }
