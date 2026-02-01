@@ -109,8 +109,8 @@
     "/proceed-with-the-plan": "ctrl+alt+y",
     "/todo-reminder": "ctrl+alt+t",
 
-    "/update-dev--kimi": "ctrl+alt+u",
-    "/update-dev--glm-4.7": "ctrl+alt+shift+u",
+    "/update-dev--glm-4.7": "ctrl+alt+u",
+    "/update-dev--kimi": "ctrl+alt+shift+u",
     "/update-dev--pickle": "alt+shift+u",
 
     "/updated-remotely--kimi": "ctrl+alt+r",
