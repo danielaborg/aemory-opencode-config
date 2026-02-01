@@ -81,15 +81,15 @@
     "/arg-test": "ctrl+alt+z",
     "/carry-on": "alt+shift+c",
 
-    "/commit-and-push--kimi": "ctrl+alt+p",
-    "/commit-and-push--glm-4.7": "ctrl+alt+shift+p",
+    "/commit-and-push--glm-4.7": "ctrl+alt+p",
+    "/commit-and-push--kimi": "ctrl+alt+shift+p",
     "/commit-and-push--pickle": "alt+shift+p",
 
     "/fix-unwanted": "ctrl+alt+w",
     "/haha": "ctrl+alt+j",
 
-    "/hard-sync-all-remotes--kimi": "ctrl+alt+h",
-    "/hard-sync-all-remotes--glm-4.7": "ctrl+alt+shift+h",
+    "/hard-sync-all-remotes--glm-4.7": "ctrl+alt+h",
+    "/hard-sync-all-remotes--kimi": "ctrl+alt+shift+h",
     "/hard-sync-all-remotes--pickle": "alt+shift+h",
     "/hard-sync-dev--pickle": "ctrl+alt+d",
 
@@ -100,8 +100,8 @@
     "/integrate-branches--kimi": "ctrl+alt+shift+q",
     "/integrate-branches--proxy-opus": "alt+shift+q",
 
-    "/merge-dev-into-branch-resolve-conflicts-and-push--kimi": "ctrl+alt+m",
-    "/merge-dev-into-branch-resolve-conflicts-and-push--glm-4.7": "ctrl+alt+shift+m",
+    "/merge-dev-into-branch-resolve-conflicts-and-push--glm-4.7": "ctrl+alt+m",
+    "/merge-dev-into-branch-resolve-conflicts-and-push--kimi": "ctrl+alt+shift+m",
     "/merge-dev-into-branch-resolve-conflicts-and-push--pickle": "alt+shift+m",
     "/merge-dev-into-branch-resolve-conflicts-and-push": "ctrl+shift+m",
 
