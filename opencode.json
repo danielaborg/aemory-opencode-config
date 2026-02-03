@@ -3,7 +3,7 @@
   "disabled_providers":[ "github-copilot-enterprise", "github-models"],
   "model": "zai-coding-plan/glm-4.7", // "llm-proxy/claude-opus-4-5-thinking",
   "small_model": "zai-coding-plan/glm-4.7",
-  "snapshot": true, // 1,
+  "snapshot": true,
   "formatter": false,
   "autoupdate": false,
   "lsp": false,
@@ -73,7 +73,7 @@
     "tool_details": "ctrl+t",
     "username_toggle": "alt+u",
 
-    // BaseOne-only keybindings:
+    // // BaseOne-only keybindings:
     // "session_continue": "alt+c",
     // "/fake_command": "ctrl+f",
 
@@ -113,7 +113,6 @@
     // "/update-dev--glm-4.7": "ctrl+alt+u",
     // "/update-dev--kimi": "ctrl+alt+shift+u",
     // "/update-dev--pickle": "alt+shift+u",
-
     // "/updated-remotely--glm-4.7": "ctrl+alt+r",
     // "/updated-remotely--kimi": "ctrl+alt+shift+r",
     // "/updated-remotely--pickle": "alt+shift+r",
