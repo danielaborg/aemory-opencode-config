@@ -8,7 +8,7 @@
   "autoupdate": false,
   "lsp": false,
   "username": "Ariane Emory",
-  "theme": "my-aura",
+  "theme": "my-vesper",
   "plugin": [
     "./plugin/MUST-have-plugin",
     // "@howaboua/pickle-thinker@0.4.0",
@@ -109,7 +109,6 @@
     // "/midsentence": "ctrl+alt+x",
     // "/proceed-with-the-plan": "ctrl+alt+y",
     // "/todo-reminder": "ctrl+alt+t",
-
     // "/update-dev--glm-4.7": "ctrl+alt+u",
     // "/update-dev--kimi": "ctrl+alt+shift+u",
     // "/update-dev--pickle": "alt+shift+u",
