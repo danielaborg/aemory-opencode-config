@@ -3,7 +3,7 @@
   "disabled_providers":[ "github-copilot-enterprise", "github-models"],
   "model": "zai-coding-plan/glm-4.7", // "llm-proxy/claude-opus-4-5-thinking",
   "small_model": "zai-coding-plan/glm-4.7",
-  "snapshot": true,
+  "snapshot": true, // 1
   "formatter": false,
   "autoupdate": false,
   "lsp": false,
@@ -126,8 +126,10 @@
     "webfetch": "allow",
     "bash": {
       // "*": "ask",
-      "*": "allow",
       "git stash*": "deny",
+      "kill*": "deny",
+      "pkill*": "deny",
+      "*": "allow",
       // "awk *": "allow",
       // "bash *": "allow", // maybe not a great idea?
       // "brew *": "ask",
