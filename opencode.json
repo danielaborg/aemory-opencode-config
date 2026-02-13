@@ -9,7 +9,7 @@
   "lsp": false,
   "username": "Ariane Emory",
   "plugin": [
-    "./plugin/MUST-have-plugin",
+    "./plugin/dont-have-plugin",
     "@howaboua/pickle-thinker@0.4.0",
     "@howaboua/opencode-usage-plugin@latest",
     // "@tarquinen/opencode-dcp@beta",
