@@ -2,18 +2,18 @@
   "$schema": "https://opencode.ai/config.json",
   "disabled_providers":[ "github-copilot-enterprise", "github-models"],
   "model": "zai-coding-plan/glm-5",
-  "small_model": "zai-coding-plan/glm-4.7-flash",
+  "small_model": "llm-proxy/cli_gemini-3-flash",
   "snapshot": true,
   "formatter": false,
   "autoupdate": false,
   "lsp": false,
   "username": "Ariane Emory",
   "plugin": [
-    "./plugin/dont-have-plugin",
-    "./plugin/MUST-have-plugin",
-    "./plugin/dont-have-another-plugin",
-    "@howaboua/pickle-thinker@0.4.0",
-    "@howaboua/opencode-usage-plugin@latest",
+    // "./plugin/dont-have-plugin",
+    // "./plugin/MUST-have-plugin",
+    // "./plugin/dont-have-another-plugin",
+    // "@howaboua/pickle-thinker@0.4.0",
+    // "@howaboua/opencode-usage-plugin@latest",
 
     // "@tarquinen/opencode-dcp@beta",
     // "./plugin/copilot-force-agent-header",
@@ -23,7 +23,7 @@
   ],
   "agent": {
     "explore": {
-      "model": "zai-coding-plan/glm-4.7-flash",
+      "model": "llm-proxy/cli_gemini-3-flash",
       "disable": false,
     },
     "general": {
